@@ -436,6 +436,8 @@ sentry-sdk[flask]==3.1.0
     # via flexmeasures
 shap==0.51.0
     # via darts
+six==1.17.0
+    # via -r requirements/app.in
 slicer==0.0.8
     # via shap
 sqlalchemy==2.1.10

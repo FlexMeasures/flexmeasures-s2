@@ -67,8 +67,6 @@ redis==7.4.1
     # via
     #   -c requirements/app.txt
     #   fakeredis
-six==1.17.0
-    # via -r requirements/test.in
 sortedcontainers==2.4.0
     # via fakeredis
 termcolor==3.4.0
