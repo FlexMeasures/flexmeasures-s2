@@ -4,20 +4,20 @@
 #
 #    pip-compile --output-file=requirements/dev.txt requirements/dev.in
 #
-ast-serialize==0.6.0
+ast-serialize==0.13.1
     # via mypy
 black==25.1.0
     # via -r requirements/dev.in
 cfgv==3.5.0
     # via pre-commit
-click==8.1.8
+click==8.5.1
     # via
     #   -c requirements/app.txt
     #   -c requirements/test.txt
     #   black
-distlib==0.4.3
+distlib==0.4.5
     # via virtualenv
-filelock==3.32.0
+filelock==4.7.0
     # via
     #   -c requirements/app.txt
     #   python-discovery
@@ -26,38 +26,39 @@ flake8==6.0.0
     # via -r requirements/dev.in
 flake8-blind-except==0.2.1
     # via -r requirements/dev.in
-identify==2.6.19
+identify==2.6.20
     # via pre-commit
-librt==0.13.0
+librt==0.17.0
     # via mypy
 mccabe==0.7.0
     # via flake8
-mypy==2.3.0
+mypy==2.5.0
     # via -r requirements/dev.in
-mypy-extensions==1.1.0
+mypy-extensions==1.2.0
     # via
     #   black
+    #   librt
     #   mypy
-nodeenv==1.10.0
+nodeenv==1.12.0
     # via pre-commit
-packaging==26.2
+packaging==26.4
     # via
     #   -c requirements/app.txt
     #   -c requirements/test.txt
     #   black
     #   setuptools-scm
     #   vcs-versioning
+    #   virtualenv
 pathspec==1.1.1
     # via
     #   black
     #   mypy
-platformdirs==4.11.0
+platformdirs==4.16.0
     # via
     #   -c requirements/app.txt
     #   black
-    #   python-discovery
     #   virtualenv
-pre-commit==4.6.1
+pre-commit==4.7.0
     # via -r requirements/dev.in
 pycodestyle==2.10.0
     # via flake8
@@ -65,23 +66,23 @@ pyflakes==3.0.1
     # via flake8
 pytest-runner==6.0.1
     # via -r requirements/dev.in
-python-discovery==1.5.0
+python-discovery==1.9.15
     # via virtualenv
-pyyaml==6.0.3
+pyyaml==6.0.5
     # via
     #   -c requirements/app.txt
     #   pre-commit
-setuptools-scm==10.2.1
+setuptools-scm==10.3.4
     # via -r requirements/dev.in
 typing-extensions==4.16.0
     # via
     #   -c requirements/app.txt
     #   mypy
-vcs-versioning==2.2.2
+vcs-versioning==2.6.0
     # via setuptools-scm
-virtualenv==21.7.0
+virtualenv==21.19.0
     # via pre-commit
-watchdog==6.0.0
+watchdog==7.1.1
     # via -r requirements/dev.in
 
 # The following packages are considered to be unsafe in a requirements file:

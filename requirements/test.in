@@ -9,3 +9,6 @@ pytest-cov
 fakeredis
 # required with fakeredis, maybe because we use rq
 lupa
+# FlexMeasures up to v1.2.0 imports six without declaring it, and python-dateutil 4 no longer pulls it in (see FlexMeasures PR #3043).
+# This requirement can go once a fixed FlexMeasures is the minimum.
+six
