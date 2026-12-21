@@ -20,7 +20,30 @@ jobs:
     strategy:
       fail-fast: false
     name: "Test (on Python 3.11)"
+    # FlexMeasures' TestingConfig expects this database, for tests that use the db fixture.
+    services:
+      postgres:
+        image: postgres:17.4
+        env:
+          POSTGRES_USER: flexmeasures_test
+          POSTGRES_PASSWORD: flexmeasures_test
+          POSTGRES_DB: flexmeasures_test
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U flexmeasures_test"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+    env:
+      PGHOST: 127.0.0.1
+      PGPORT: 5432
+      PGUSER: flexmeasures_test
+      PGDATABASE: flexmeasures_test
+      PGPASSWORD: flexmeasures_test
     steps:
+      - name: Load PostgreSQL extensions that FlexMeasures needs
+        run: psql -c "CREATE EXTENSION IF NOT EXISTS cube; CREATE EXTENSION IF NOT EXISTS earthdistance;"
       - uses: actions/setup-python@v4
         with:
           python-version: 3.11

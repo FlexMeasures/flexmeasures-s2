@@ -13,8 +13,9 @@ from flexmeasures.conftest import (  # noqa F401
 def app():
     print("APP FIXTURE")
 
-    # Adding this plugin, making sure the name is known (as last part of plugin path)
-    test_app = create_flexmeasures_app(env="testing", plugins=["../flexmeasures_s2"])
+    # Load this plugin by its package name, as installed:
+    # FlexMeasures v1.2 refuses a plugin entry spelled out as a file path that does not exist, such as "../flexmeasures_s2".
+    test_app = create_flexmeasures_app(env="testing", plugins=["flexmeasures_s2"])
 
     # Establish an application context before running the tests.
     ctx = test_app.app_context()

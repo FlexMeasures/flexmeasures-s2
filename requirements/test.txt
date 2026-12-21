@@ -8,19 +8,19 @@ blinker==1.9.0
     # via
     #   -c requirements/app.txt
     #   flask
-click==8.1.8
+click==8.5.1
     # via
     #   -c requirements/app.txt
     #   flask
-coverage[toml]==7.15.2
+coverage[toml]==7.18.0
     # via pytest-cov
-fakeredis==2.36.2
+fakeredis==2.41.0
     # via -r requirements/test.in
 flask==3.1.3
     # via
     #   -c requirements/app.txt
     #   pytest-flask
-iniconfig==2.3.0
+iniconfig==2.3.1
     # via pytest
 itsdangerous==2.2.0
     # via
@@ -30,25 +30,25 @@ jinja2==3.1.6
     # via
     #   -c requirements/app.txt
     #   flask
-lupa==2.8
+lupa==2.9
     # via -r requirements/test.in
-markupsafe==3.0.3
+markupsafe==3.0.4
     # via
     #   -c requirements/app.txt
     #   flask
     #   jinja2
     #   werkzeug
-packaging==26.2
+packaging==26.4
     # via
     #   -c requirements/app.txt
     #   pytest
-pluggy==1.6.0
+pluggy==1.7.0
     # via
     #   pytest
     #   pytest-cov
-pygments==2.20.0
+pygments==2.21.0
     # via pytest
-pytest==9.1.1
+pytest==9.2.0
     # via
     #   -r requirements/test.in
     #   pytest-cov
@@ -59,19 +59,19 @@ pytest-cov==7.1.0
     # via -r requirements/test.in
 pytest-flask==1.3.0
     # via -r requirements/test.in
-pytest-mock==3.15.1
+pytest-mock==3.17.0
     # via -r requirements/test.in
 pytest-sugar==1.1.1
     # via -r requirements/test.in
-redis==8.0.1
+redis==7.4.1
     # via
     #   -c requirements/app.txt
     #   fakeredis
 sortedcontainers==2.4.0
     # via fakeredis
-termcolor==3.3.0
+termcolor==3.4.0
     # via pytest-sugar
-werkzeug==3.1.8
+werkzeug==3.1.9
     # via
     #   -c requirements/app.txt
     #   flask

@@ -1,2 +1,5 @@
 flexmeasures>=0.24.0
 s2-python
+# Workaround: FlexMeasures 1.2.0 imports six without declaring it, and python-dateutil 4 no longer pulls it in.
+# FlexMeasures #3064 fixes this in 1.2.1: remove once flexmeasures>=1.2.1 is required.
+six

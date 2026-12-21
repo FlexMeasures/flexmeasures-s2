@@ -33,3 +33,11 @@ or:
 Try it:
 
     pre-commit run --all-files --show-diff-on-failure
+
+Run the tests with:
+
+    pytest
+
+Some tests use the database, as FlexMeasures' own tests do: a Postgres database `flexmeasures_test` on localhost
+(user and password `flexmeasures_test`) with the `cube` and `earthdistance` extensions.
+CI sets one up in the Test job of `.github/workflows/lint-and-test.yml`.
